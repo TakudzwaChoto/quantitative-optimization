@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Table1_FedAvg_Clean",
+    "success": false,
+    "stdout": "",
+    "stderr": "",
+    "timestamp": "2026-05-11T12:03:31.493095"
+  },
+  {
+    "name": "Table1_Static8bit_Clean",
+    "success": false,
+    "stdout": "",
+    "stderr": "",
+    "timestamp": "2026-05-11T13:53:51.375225"
+  },
+  {
+    "name": "Table1_Cosine_Clean",
+    "success": false,
+    "stdout": "",
+    "stderr": "",
+    "timestamp": "2026-05-11T13:55:11.404713"
+  },
+  {
+    "name": "Table1_Dynamic_Clean",
+    "success": false,
+    "stdout": "",
+    "stderr": "",
+    "timestamp": "2026-05-11T15:52:00.021618"
+  },
+  {
+    "name": "Table1_QRAFL_Clean",
+    "success": false,
+    "stdout": "",
+    "stderr": "",
+    "timestamp": "2026-05-11T16:46:53.976403"
+  }
+]

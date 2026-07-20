@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Table1_FedAvg_Clean_Paper",
+    "success": false,
+    "stdout": "",
+    "stderr": "Experiment timed out after 8 hours",
+    "timestamp": "2026-05-11T07:21:36.894863"
+  }
+]
